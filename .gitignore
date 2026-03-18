@@ -1,0 +1,11 @@
+# IDE files
+.trae/
+.vscode/
+
+# test files
+archive/
+temp/
+testdata/
+
+# build files
+releases/
